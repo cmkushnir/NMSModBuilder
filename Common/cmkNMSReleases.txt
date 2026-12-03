@@ -31,6 +31,7 @@
 - so users in general wouldn't need to edit this file,
 - but if they do make local edits we don't overwrite them.
 
+7.16, Holiday Expeditions, 2026-11-30, 7.15.2.1, v7.15.2-pre1
 7.15.0.1, Holiday Expeditions, 2026-11-26, 7.15.2.1, v7.15.2-pre1
 7.15, Holiday Expeditions, 2026-11-24, 7.15.0.1, v7.15.0-pre1
 
